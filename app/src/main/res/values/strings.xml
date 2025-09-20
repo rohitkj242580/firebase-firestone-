@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="enter_title">Enter Title</string>
+    <string name="enter_description">enter description</string>
+    <string name="save">add</string>
+    <string name="load">Load</string>
+    <string name="enter_id">enter priority</string>
+    <string name="enter_tags">tags</string>
+</resources>
